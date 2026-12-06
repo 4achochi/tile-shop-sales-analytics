@@ -60,6 +60,30 @@ tile_shop_analytics/
 
 Gross profit is **not net profit** because rent, salaries, transport, taxes and other operating expenses are not included.
 
+## Dashboard Preview
+
+The project includes an interactive Streamlit dashboard that allows users to explore tile shop performance across branches, products, brands and time periods.
+
+### Dashboard Overview
+
+![Tile Shop Analytics Dashboard](screenshots/dashboard_overview.png)
+
+### Key Features
+
+- Interactive sales and date filters
+- Revenue and gross profit KPIs
+- Monthly sales performance trends
+- Branch-level performance comparisons
+- Tile type and brand revenue analysis
+- Latest transaction records
+
+### Business Value
+
+This project demonstrates how Python, SQL and data visualisation can transform retail transaction data into useful business insights for decision-making.
+
+**Note:** The dataset is synthetic and was created for educational and portfolio demonstration purposes.
+
+
 ## GitHub description
 `Python, SQL and Streamlit analysis of 5,000 simulated Kenyan tile-shop sales transactions, with business KPIs and an interactive dashboard.`
 
